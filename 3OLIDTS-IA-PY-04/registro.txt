@@ -1,0 +1,7 @@
+Nombre: Ximena
+Apellidos: Sol
+Edad: 18
+Teléfono: 9614711016
+Estatura: 1.64
+Género: Femenino
+========================================
